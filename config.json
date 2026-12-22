@@ -1,4 +1,4 @@
 {
-  "baseUrl": "http://privaterexyyy.rexypediaa.biz.id:3000",
-  "wsUrl": "ws://privaterexyyy.rexypediaa.biz.id:3000"
+  "baseUrl": "http://panel.pterodactyl.cloud:4797",
+  "wsUrl": "ws://panel.pterodactyl.cloud:4797"
 }
